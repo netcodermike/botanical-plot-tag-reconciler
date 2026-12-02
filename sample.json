@@ -1,0 +1,84 @@
+{
+  "previous": [
+    {
+      "tag": "A-01",
+      "plot": "East bed",
+      "plant": "Rosemary",
+      "status": "active"
+    },
+    {
+      "tag": "A-02",
+      "plot": "East bed",
+      "plant": "Parsley",
+      "status": "active"
+    },
+    {
+      "tag": "A-03",
+      "plot": "North bed",
+      "plant": "Fern",
+      "status": "active"
+    },
+    {
+      "tag": "A-04",
+      "plot": "South bed",
+      "plant": "Basil",
+      "status": "active"
+    },
+    {
+      "tag": "A-05",
+      "plot": "Nursery",
+      "plant": "Mint",
+      "status": "active"
+    },
+    {
+      "tag": "A-06",
+      "plot": "West bed",
+      "plant": "Thyme",
+      "status": "active"
+    }
+  ],
+  "current": [
+    {
+      "tag": " a-01 ",
+      "plot": "West bed",
+      "plant": "Rosemary",
+      "status": "active"
+    },
+    {
+      "tag": "A-02",
+      "plot": "East bed",
+      "plant": "Parsley",
+      "status": "dormant"
+    },
+    {
+      "tag": "A-03",
+      "plot": "North bed",
+      "plant": "Fern",
+      "status": "active"
+    },
+    {
+      "tag": "a-03",
+      "plot": "Shade bed",
+      "plant": "Fern",
+      "status": "quarantine"
+    },
+    {
+      "tag": "A-05",
+      "plot": "Nursery",
+      "plant": "Mint",
+      "status": "active"
+    },
+    {
+      "tag": "A-06",
+      "plot": "Formal bed",
+      "plant": "Thyme",
+      "status": "flowering"
+    },
+    {
+      "tag": "A-07",
+      "plot": "South bed",
+      "plant": "Lemon balm",
+      "status": "active"
+    }
+  ]
+}
